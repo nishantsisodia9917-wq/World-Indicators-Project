@@ -1,0 +1,15 @@
+Country,Region,Year,Population,Birth Rate,GDP,Health Exp % GDP,Infant Mortality Rate,Life Expectancy Male,Life Expectancy Female
+United States,US,2000,282000000,14.2,10284,13.4,7,74.1,79.5
+United States,US,2005,295000000,13.5,13037,14.7,6.8,75.2,80.1
+United States,US,2010,309000000,12.5,14593,16.4,6.1,76.2,80.7
+United States,US,2012,314000000,12.5,16155,16.9,6,76.3,81.0
+
+Germany,Europe,2000,82200000,9.4,1941,10.4,4.4,75.0,81.2
+Germany,Europe,2005,82400000,8.4,2832,10.9,3.9,76.2,82.0
+Germany,Europe,2010,81700000,8.2,3397,11.3,3.5,77.4,82.6
+Germany,Europe,2012,80400000,8.1,3425,11.6,3.4,78.1,83.0
+
+France,Europe,2000,59200000,13.0,1360,10.1,4.5,74.8,82.4
+France,Europe,2005,60800000,12.7,2143,11.0,3.9,75.9,83.5
+France,Europe,2010,62200000,12.5,2659,11.6,3.7,77.1,84.0
+France,Europe,2012,63300000,12.4,2685,11.7,3.4,78.0,84.5
